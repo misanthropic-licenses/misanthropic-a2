@@ -1,0 +1,153 @@
+--- comparison/original.txt
++++ EXAMPLE.txt
+@@ -1,14 +1,14 @@
+-
+-                                 Apache License
+-                           Version 2.0, January 2004
+-                        http://www.apache.org/licenses/
++   Misanthropic A2
++   Custom draft version 0.2
++   Custom terms with exclusions. This differs from the Apache License, Version 2.0.
++   LicenseRef-Misanthropic-A2-Draft-0.2
+ 
+    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+ 
+    1. Definitions.
+ 
+       "License" shall mean the terms and conditions for use, reproduction,
+-      and distribution as defined by Sections 1 through 9 of this document.
++      and distribution as defined by Sections 1 through 10 of this document.
+ 
+       "Licensor" shall mean the copyright owner or entity authorized by
+       the copyright owner that is granting the License.
+@@ -21,8 +21,9 @@
+       otherwise, or (ii) ownership of fifty percent (50%) or more of the
+       outstanding shares, or (iii) beneficial ownership of such entity.
+ 
+-      "You" (or "Your") shall mean an individual or Legal Entity
+-      exercising permissions granted by this License.
++      "You" (or "Your") shall mean the individual or single legal entity
++      exercising permissions granted by this License, assessed separately
++      from each related entity.
+ 
+       "Source" form shall mean the preferred form for making modifications,
+       including but not limited to software source code, documentation
+@@ -65,14 +66,17 @@
+       subsequently incorporated within the Work.
+ 
+    2. Grant of Copyright License. Subject to the terms and conditions of
+-      this License, each Contributor hereby grants to You a perpetual,
++      this License, each Contributor hereby grants to You, solely within
++      the Scope in Section 10, a perpetual,
+       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+       copyright license to reproduce, prepare Derivative Works of,
+-      publicly display, publicly perform, sublicense, and distribute the
++      publicly display, publicly perform, sublicense only within that
++      same continuing Scope, and distribute the
+       Work and such Derivative Works in Source or Object form.
+ 
+    3. Grant of Patent License. Subject to the terms and conditions of
+-      this License, each Contributor hereby grants to You a perpetual,
++      this License, each Contributor hereby grants to You, solely within
++      the Scope in Section 10, a perpetual,
+       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+       (except as stated in this section) patent license to make, have made,
+       use, offer to sell, sell, import, and otherwise transfer the Work,
+@@ -87,7 +91,8 @@
+       granted to You under this License for that Work shall terminate
+       as of the date such litigation is filed.
+ 
+-   4. Redistribution. You may reproduce and distribute copies of the
++   4. Redistribution. Within the Scope in Section 10, You may reproduce
++      and distribute copies of the
+       Work or Derivative Works thereof in any medium, with or without
+       modifications, and in Source or Object form, provided that You
+       meet the following conditions:
+@@ -126,7 +131,8 @@
+       for use, reproduction, or distribution of Your modifications, or
+       for any such Derivative Works as a whole, provided Your use,
+       reproduction, and distribution of the Work otherwise complies with
+-      the conditions stated in this License.
++      the conditions stated in this License. Different terms cannot
++      enlarge the permissions for the Work under this License.
+ 
+    5. Submission of Contributions. Unless You explicitly state otherwise,
+       any Contribution intentionally submitted for inclusion in the Work
+@@ -174,11 +180,60 @@
+       incurred by, or claims asserted against, such Contributor by reason
+       of your accepting any such warranty or additional liability.
+ 
++   10. Scope.
++
++      "Covered Material" means the Work to the extent Contributors can
++      license it, including its protected portions in Derivative Works
++      and larger works, in Source or Object form.
++
++      (a) This grant gives no rights to Anthropic, PBC (even if renamed),
++      any entity it directly or indirectly controls, or any current employee
++      of any of them, including for personal use. Control means the power
++      to direct management alone through votes, board appointments or
++      contract. You cannot rely on this grant for acts by such a party or
++      when acting as its agent. Status is assessed at each act.
++      Eligibility can return for future acts when employment or control ends.
++
++      (b) Claude means any model in Anthropic's Claude family, including
++      any version or renamed deployment, through any provider, intermediary
++      or tool, regardless of data retention. This grant excludes acts by
++      which You knowingly supply Covered Material to Claude for processing
++      or knowingly cause or authorize Claude to read, index, analyze, change
++      or otherwise process it, directly or through tools. It also excludes
++      knowingly using Covered Material to train or evaluate Claude.
++      Knowledge requires actual awareness both of the involvement of Claude
++      and of the handling of Covered Material in that operation.
++
++      (c) The same limit applies when You knowingly cause or authorize
++      Claude to direct a test of Covered Material itself, run it as a target
++      or invoke it as a tool, even if Claude receives no code or output.
++      Merely loading an unchanged dependency in an ordinary build or test
++      of other software is outside this limit, even if Claude starts the
++      job, provided Claude neither targets that dependency nor receives
++      or otherwise processes its contents under (b).
++
++      (d) A subscription, customer relationship or unrelated use of Claude
++      does not exclude anyone. These limits follow Covered Material, not
++      independent code or results merely used with it. An excluded act does
++      not cancel permissions for other acts, undo previously authorized acts
++      or affect other recipients' permissions. No onward permission under
++      this grant can exceed its scope.
++
++      (e) For the excluded parties and acts only, the holders expressly
++      reserve rights of reproduction and extraction for text and data mining
++      to the extent permitted by law. Independent permissions and rights
++      under applicable law, including exceptions, remain unaffected.
++
++      (f) This Scope defines both grants throughout their term. Neither
++      "have made" nor any other authorization under this License extends
++      them beyond it. Renewed eligibility does not restore patent licenses
++      terminated under Section 3.
++
+    END OF TERMS AND CONDITIONS
+ 
+-   APPENDIX: How to apply the Apache License to your work.
++   APPENDIX: How to apply Misanthropic A2 to your work.
+ 
+-      To apply the Apache License to your work, attach the following
++      To apply Misanthropic A2 (draft version 0.2), attach the following
+       boilerplate notice, with the fields enclosed by brackets "[]"
+       replaced with your own identifying information. (Don't include
+       the brackets!)  The text should be enclosed in the appropriate
+@@ -189,11 +244,10 @@
+ 
+    Copyright [yyyy] [name of copyright owner]
+ 
+-   Licensed under the Apache License, Version 2.0 (the "License");
++   Covered Work — [release and files, specifying exclusions]
++   Licensed under Misanthropic A2, draft version 0.2 (the "License");
+    you may not use this file except in compliance with the License.
+-   You may obtain a copy of the License at
+-
+-       http://www.apache.org/licenses/LICENSE-2.0
++   A copy of the License accompanies the Work.
+ 
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
